@@ -39,7 +39,7 @@ The ESP32 hosts a simple web server that allows turning the LED ON and OFF from 
 
 ## 🖼️ Circuit
 
-![Circuit](diagrams/circuit.jpg)
+![Circuit](diagrams/circuit.JPG)
 
 ---
 
